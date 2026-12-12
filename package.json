@@ -18,7 +18,7 @@
         "migrations",
         "lint"
     ],
-    "author": "",
+    "author": "turfin-logic",
     "license": "ISC",
     "type": "commonjs",
     "dependencies": {
